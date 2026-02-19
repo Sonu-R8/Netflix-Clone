@@ -1,0 +1,77 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.7) 10%, rgba(0, 0, 0, 0));
+  padding: 20px 50px;
+}
+
+.header__nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header__left {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.header__logo {
+  width: 120px;
+  height: auto;
+  cursor: pointer;
+}
+
+.header__navItems {
+  display: flex;
+  gap: 20px;
+}
+
+.header__navItem {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 400;
+  transition: color 0.3s;
+}
+
+.header__navItem:hover {
+  color: #b3b3b3;
+}
+
+.header__right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.header__search {
+  cursor: pointer;
+}
+
+.header__search:hover svg {
+  color: #b3b3b3;
+}
+
+.header__user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header__userName {
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.header__userImg {
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+  border-radius: 4px;
+}
